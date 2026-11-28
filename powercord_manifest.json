@@ -1,8 +1,8 @@
 {
-  "name" : "NotAnotherAnimeTheme",
+  "name" : "NyrrClyTheme",
   "description" : "A easily customizable and automatically updating theme for Discord",
-  "version" : "3.2",
-  "author" : "puckzxz#2080",
-  "theme" : "NotAnotherAnimeTheme.theme.css",
+  "version" : "3.3",
+  "author" : "nyrrcly",
+  "theme" : "NyrrCly.theme.css",
   "license" : "Unlicense"
 }
